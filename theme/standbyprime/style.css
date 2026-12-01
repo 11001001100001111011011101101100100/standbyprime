@@ -1,0 +1,55 @@
+/*
+Theme Name: StandbyPRIME
+Theme URI: https://example.com/standbyprime
+Author: David Jackson
+Description: Block theme for StandbyPRIME - generator repair, inspection and maintenance (Chester, VA).
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.8
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: standbyprime
+*/
+
+/* Brand mark: bolt + wordmark (no image needed) */
+.sp-brand .wp-block-site-title { margin: 0; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+.sp-brand .wp-block-site-title a { color: #fff; text-decoration: none; display: inline-flex; align-items: center; gap: .45rem; }
+.sp-brand .wp-block-site-title a::before {
+	content: ""; width: 1.15em; height: 1.15em; display: inline-block;
+	background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23F5A623' d='M13 2 4 14h6l-1 8 9-12h-6z'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+
+/* Top bar + header */
+.sp-topbar { font-size: .875rem; }
+.sp-topbar a { color: #fff; text-decoration: none; font-weight: 700; }
+.sp-header .wp-block-navigation a { color: #fff; font-weight: 600; text-decoration: none; }
+.sp-header .wp-block-navigation a:hover { color: #F5A623; }
+.sp-header .wp-block-navigation__responsive-container.is-menu-open { background: #07152B; }
+
+/* Cards */
+.sp-card { border-top: 4px solid #F5A623; border-radius: 8px; box-shadow: 0 2px 14px rgba(11,31,58,.08); height: 100%; }
+.sp-card h3 { margin-top: 0; }
+.sp-plan.is-featured { border-top-color: #0B1F3A; box-shadow: 0 6px 24px rgba(11,31,58,.18); }
+.sp-eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .8rem; font-weight: 800; color: #D98A0B; margin: 0; }
+.sp-hero .sp-eyebrow, .sp-dark .sp-eyebrow { color: #F5A623; }
+.sp-hero h1, .sp-hero p, .sp-dark h2, .sp-dark h3, .sp-dark p { color: #fff; }
+.sp-step-num { width: 2.6rem; height: 2.6rem; border-radius: 50%; background: #F5A623; color: #07152B; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 0 0 .75rem; }
+.sp-check { list-style: none; padding-left: 0; }
+.sp-check li { padding-left: 1.6rem; margin-bottom: .45rem; position: relative; }
+.sp-check li::before { content: "\2713"; position: absolute; left: 0; color: #D98A0B; font-weight: 800; }
+
+/* Demo form */
+.sp-form label { display: block; font-weight: 700; margin-bottom: .25rem; }
+.sp-form input, .sp-form select, .sp-form textarea { width: 100%; padding: .7rem .8rem; border: 1px solid #C9D0DC; border-radius: 6px; font: inherit; box-sizing: border-box; }
+.sp-form .sp-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+.sp-form .sp-field { margin-bottom: 1rem; }
+.sp-form button { background: #F5A623; color: #07152B; border: 0; font-weight: 800; padding: .9rem 1.8rem; border-radius: 6px; cursor: pointer; font-size: 1rem; }
+.sp-form button:hover { background: #D98A0B; }
+@media (max-width: 640px) { .sp-form .sp-row { grid-template-columns: 1fr; } }
+
+/* Footer */
+.sp-footer a { color: #fff; }
+.sp-footer a:hover { color: #F5A623; }
+.sp-footer p, .sp-footer li { color: #B3BDD0; }
+.sp-footer h4 { color: #fff; }
