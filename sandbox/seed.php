@@ -64,7 +64,7 @@ $sample = get_page_by_path( 'sample-page', OBJECT, 'page' );
 if ( $sample ) { wp_delete_post( $sample->ID, true ); }
 
 update_option( 'blogname', 'StandbyPRIME' );
-update_option( 'blogdescription', '' );   // live site has no tagline (synced 2026-12-03)
+update_option( 'blogdescription', 'Generator repair and maintenance in Richmond, VA' );   // matches live (set by David 2026-12-03)
 update_option( 'show_on_front', 'page' );
 if ( $frontId ) { update_option( 'page_on_front', $frontId ); }
 update_option( 'permalink_structure', '/%postname%/' );
