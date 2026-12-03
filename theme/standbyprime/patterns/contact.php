@@ -37,7 +37,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><strong>Phone:</strong> <a href="tel:+15555550100">(555) 555-0100</a><br><strong>Email:</strong> <a href="mailto:service@example.com">service@example.com</a><br><strong>Hours:</strong> Mon&ndash;Fri 8&ndash;5, emergency service 24/7<br><strong>Area:</strong> Chester, VA &amp; the surrounding tri-county area</p>
+<p><strong>Phone:</strong> <a href="tel:+18043127473">(804) 312-7473</a><br><strong>Email:</strong> <a href="mailto:admin@standbyprime.com">admin@standbyprime.com</a><br><strong>Hours:</strong> Mon&ndash;Fri 8&ndash;5, emergency service 24/7<br><strong>Area:</strong> Richmond, VA &amp; surrounding areas</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
