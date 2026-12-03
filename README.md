@@ -1,6 +1,6 @@
 # StandbyPRIME - WordPress sandbox and migration kit
 
-Business: StandbyPRIME (Power Repair & Inspection Maintenance Experts), generator repair and maintenance, Chester, VA. Repair and maintenance only, no installs.
+Business: StandbyPRIME (Power Repair & Inspection Maintenance Experts), generator repair and maintenance, Richmond, VA and surrounding areas. Repair and maintenance only, no installs. Residential customers only for now.
 
 ## What is in here
 

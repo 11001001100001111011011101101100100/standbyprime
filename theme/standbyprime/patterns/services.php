@@ -75,7 +75,7 @@
 
 <!-- wp:list {"className":"sp-check"} -->
 <ul class="sp-check"><!-- wp:list-item -->
-<li>Multi-point condition inspection with written report</li>
+<li>Multi-point condition inspection with a report</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->

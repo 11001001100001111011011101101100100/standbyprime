@@ -16,7 +16,7 @@ kses_remove_filters();
 $pages = array(
 	array( 'slug' => 'home',              'title' => 'Home',              'pattern' => 'home' ),
 	array( 'slug' => 'services',          'title' => 'Services',          'pattern' => 'services' ),
-	array( 'slug' => 'maintenance-plans', 'title' => 'Maintenance Plans', 'pattern' => 'plans' ),
+	array( 'slug' => 'plans',             'title' => 'PrimeGuard Maintenance Plans', 'pattern' => 'plans' ),
 	array( 'slug' => 'about',             'title' => 'About',             'pattern' => 'about' ),
 	array( 'slug' => 'contact',           'title' => 'Contact',           'pattern' => 'contact' ),
 );
@@ -64,7 +64,7 @@ $sample = get_page_by_path( 'sample-page', OBJECT, 'page' );
 if ( $sample ) { wp_delete_post( $sample->ID, true ); }
 
 update_option( 'blogname', 'StandbyPRIME' );
-update_option( 'blogdescription', 'Generator repair, inspection & maintenance - Chester, VA' );
+update_option( 'blogdescription', '' );   // live site has no tagline (synced 2026-12-03)
 update_option( 'show_on_front', 'page' );
 if ( $frontId ) { update_option( 'page_on_front', $frontId ); }
 update_option( 'permalink_structure', '/%postname%/' );

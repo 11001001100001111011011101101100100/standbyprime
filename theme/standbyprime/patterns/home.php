@@ -8,7 +8,7 @@
 ?>
 <!-- wp:group {"align":"full","className":"sp-hero","gradient":"hero","style":{"spacing":{"padding":{"top":"6rem","bottom":"6rem"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull sp-hero has-hero-gradient-background has-background" style="padding-top:6rem;padding-bottom:6rem"><!-- wp:paragraph {"className":"sp-eyebrow"} -->
-<p class="sp-eyebrow">Generator repair &amp; maintenance &middot; Chester, VA</p>
+<p class="sp-eyebrow">Generator repair &amp; maintenance &middot; Richmond &amp; surrounding areas</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1} -->
@@ -25,9 +25,65 @@
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/maintenance-plans/">See Maintenance Plans</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/plans/">See PrimeGuard Plans</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","backgroundColor":"navy","style":{"spacing":{"padding":{"top":"3rem","bottom":"3rem"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-navy-background-color has-background" style="padding-top:3rem;padding-bottom:3rem"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"className":"sp-card","style":{"spacing":{"padding":{"top":"1.75rem","bottom":"1.75rem","left":"1.75rem","right":"1.75rem"}},"border":{"top":{"color":"#F5A623","width":"4px"}}},"backgroundColor":"navy-deep","layout":{"type":"constrained"}} -->
+<div class="wp-block-group sp-card has-navy-deep-background-color has-background" style="border-top-color:#F5A623;border-top-width:4px;padding-top:1.75rem;padding-right:1.75rem;padding-bottom:1.75rem;padding-left:1.75rem"><!-- wp:heading {"level":3,"textColor":"amber"} -->
+<h3 class="wp-block-heading has-amber-color has-text-color">Repair</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"textColor":"white"} -->
+<p class="has-white-color has-text-color">Won&#8217;t start or won&#8217;t transfer? We diagnose on site and get you back online.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontWeight":"700"},"elements":{"link":{"color":{"text":"#F5A623"}}}}} -->
+<p class="has-link-color" style="font-weight:700"><a href="/services/">See repair services &rarr;</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"className":"sp-card","style":{"spacing":{"padding":{"top":"1.75rem","bottom":"1.75rem","left":"1.75rem","right":"1.75rem"}},"border":{"top":{"color":"#F5A623","width":"4px"}}},"backgroundColor":"navy-deep","layout":{"type":"constrained"}} -->
+<div class="wp-block-group sp-card has-navy-deep-background-color has-background" style="border-top-color:#F5A623;border-top-width:4px;padding-top:1.75rem;padding-right:1.75rem;padding-bottom:1.75rem;padding-left:1.75rem"><!-- wp:heading {"level":3,"textColor":"amber"} -->
+<h3 class="wp-block-heading has-amber-color has-text-color">Inspection</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"textColor":"white"} -->
+<p class="has-white-color has-text-color">A documented, point-by-point check so you know your generator&#8217;s real condition.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontWeight":"700"},"elements":{"link":{"color":{"text":"#F5A623"}}}}} -->
+<p class="has-link-color" style="font-weight:700"><a href="/services/">See inspections &rarr;</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"className":"sp-card","style":{"spacing":{"padding":{"top":"1.75rem","bottom":"1.75rem","left":"1.75rem","right":"1.75rem"}},"border":{"top":{"color":"#F5A623","width":"4px"}}},"backgroundColor":"navy-deep","layout":{"type":"constrained"}} -->
+<div class="wp-block-group sp-card has-navy-deep-background-color has-background" style="border-top-color:#F5A623;border-top-width:4px;padding-top:1.75rem;padding-right:1.75rem;padding-bottom:1.75rem;padding-left:1.75rem"><!-- wp:image {"id":35,"width":"48px","sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full is-resized"><img src="https://standbyprime.com/wp-content/uploads/2026/12/primeguard-shield.png" alt="PrimeGuard shield" class="wp-image-35" style="width:48px" /></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"textColor":"amber"} -->
+<h3 class="wp-block-heading has-amber-color has-text-color">Maintenance &middot; PrimeGuard</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"textColor":"white"} -->
+<p class="has-white-color has-text-color">PrimeGuard plans: scheduled service so your generator starts when the power goes out.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontWeight":"700"},"elements":{"link":{"color":{"text":"#F5A623"}}}}} -->
+<p class="has-link-color" style="font-weight:700"><a href="/plans/">See PrimeGuard plans &rarr;</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"align":"full","gradient":"amber-band","style":{"spacing":{"padding":{"top":"1.25rem","bottom":"1.25rem"}}},"layout":{"type":"constrained"}} -->
@@ -52,7 +108,7 @@
 
 <!-- wp:column {"verticalAlignment":"center"} -->
 <div class="wp-block-column is-vertically-aligned-center"><!-- wp:paragraph {"align":"center","textColor":"navy-deep","style":{"typography":{"fontWeight":"800"}}} -->
-<p class="has-text-align-center has-navy-deep-color has-text-color" style="font-weight:800">Local to Chester, VA</p>
+<p class="has-text-align-center has-navy-deep-color has-text-color" style="font-weight:800">Serving Richmond &amp; surrounding areas</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>

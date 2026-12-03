@@ -22,7 +22,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>[Owner bio placeholder: background, years of experience, training and certifications, and why the business was started in Chester, VA.]</p>
+<p>[Owner bio placeholder: background, years of experience, training and certifications, and why the business was started in Richmond, VA.]</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
