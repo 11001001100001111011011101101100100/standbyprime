@@ -26,7 +26,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Steven is Generac certified and can process Generac warranty claims. StandbyPRIME focuses on repair and scheduled maintenance, including <a href="/plans/">PrimeGuard maintenance plans</a>.</p>
+<p>Steven is Generac certified. StandbyPRIME focuses on repair and scheduled maintenance, including <a href="/plans/">PrimeGuard maintenance plans</a>.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
