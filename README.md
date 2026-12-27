@@ -2,6 +2,13 @@
 
 Business: StandbyPRIME (Power Repair & Inspection Maintenance Experts), generator repair and maintenance, Richmond, VA and surrounding areas. Repair and maintenance only, no installs. Residential customers only for now.
 
+## Business info
+
+- Phone (call or text): (804) 312-7473. Email: admin@standbyprime.com. Facebook: https://www.facebook.com/standbyprime
+- Regular hours: Mon-Fri 8:00 AM-5:00 PM.
+- Emergency service: 24 hours a day, 7 days a week, by call or text. **Added Dec 27, 2026** (David's decision).
+- After-hours pricing and response times are not decided, so the site doesn't mention them.
+
 ## What is in here
 
 | File | Purpose |
