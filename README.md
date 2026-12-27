@@ -1,6 +1,13 @@
 # StandbyPRIME - WordPress sandbox and migration kit
 
-Business: StandbyPRIME (Power Repair & Inspection Maintenance Experts), generator repair and maintenance, Chester, VA. Repair and maintenance only, no installs.
+Business: StandbyPRIME (Power Repair & Inspection Maintenance Experts), generator repair and maintenance, Richmond, VA and surrounding areas. Repair and maintenance only, no installs. Residential customers only for now.
+
+## Business info
+
+- Phone (call or text): (804) 312-7473. Email: admin@standbyprime.com. Facebook: https://www.facebook.com/standbyprime
+- Regular hours: Mon-Fri 8:00 AM-5:00 PM.
+- Emergency service: 24 hours a day, 7 days a week, by call or text. **Added Dec 27, 2026** (David's decision).
+- After-hours pricing and response times are not decided, so the site doesn't mention them.
 
 ## What is in here
 
@@ -37,17 +44,29 @@ Do this in order:
    - In the sandbox run Tools > Export > Pages, then on the host Tools > Import > WordPress, or
    - On the host create pages and insert patterns from the inserter (Patterns > StandbyPRIME): Home, Services, Plans, About, Contact.
 4. Settings > Reading: set Home to the static page "Home". Settings > Permalinks: Post name.
-5. Replace placeholders: phone `(555) 555-0100`, email `service@example.com`, plan prices `$XXX`, owner bio, hours, brands, coverage area (search the theme and pages for these).
+5. Check that phone, email, hours and plan prices match "Business info" above and the live site.
 6. Replace the demo contact form (a plain HTML form that only shows an alert) with a real form plugin, e.g. WPForms Lite or Contact Form 7, and route to Steven's email.
 7. Settings > Reading: untick "Discourage search engines" at launch (the seed turns it on).
 8. Add: logo/favicon (Appearance > Editor), Google Business Profile, real photos, SEO plugin, backups, security plugin, SMTP for form email.
 
 Internal links in content are root-relative (`/contact/`), so they work on a domain root with no search-replace. Only the sandbox shim handles Playground's sub-path.
 
+## Live SEO settings (set in WordPress, not in the theme)
+
+Updated 12/27/2026 for 24/7 emergency service. WordPress adds the site name after each title (the tagline on Home).
+
+| Page | Title | Description |
+|---|---|---|
+| Home | StandbyPRIME 24/7 Emergency Service | Home generator repair and maintenance in Richmond, VA and surrounding areas. 24/7 emergency service: call or text (804) 312-7473. |
+| Services | 24/7 Generator Repair Services in Richmond, VA | Standby and portable generator repair, load testing, battery and transfer switch service in Richmond, VA. 24/7 emergency service. |
+| Contact | 24/7 Generator Service in Richmond, VA: Contact Us | Request generator repair or maintenance in Richmond, VA. For 24/7 emergency service call or text (804) 312-7473, or send details online. |
+
+These three pages also have matching Open Graph titles and descriptions. The site has no LocalBusiness structured data yet.
+
 ## Claims and details to confirm with Steven before launch
 
 - Name spelling: StandbyPRIME (project title in Claude says "StanbyPRIME").
-- Service list, "All Major Brands", "24/7 Emergency Service", hours, tri-county coverage area.
+- Service list, "All Major Brands", coverage area.
 - Licensing/insurance: deliberately not claimed on the site. Add once confirmed.
 - No testimonials included (none exist yet). Add real ones only.
 

@@ -12,19 +12,39 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"fontSize":"large"} -->
-<p class="has-large-font-size">Repair, inspection and maintenance for standby and portable generators.</p>
+<p class="has-large-font-size">Repair, inspection and maintenance for standby generators, with 24/7 emergency service.</p>
 <!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","gradient":"amber-band","style":{"spacing":{"padding":{"top":"2.5rem","bottom":"2.5rem"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-amber-band-gradient-background has-background" style="padding-top:2.5rem;padding-bottom:2.5rem"><!-- wp:heading {"textAlign":"center","textColor":"navy-deep"} -->
+<h2 class="wp-block-heading has-text-align-center has-navy-deep-color has-text-color">24/7 Emergency Service</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","textColor":"navy-deep"} -->
+<p class="has-text-align-center has-navy-deep-color has-text-color">Generator down? Emergency help is available 24 hours a day, 7 days a week.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"navy-deep","textColor":"white"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-white-color has-navy-deep-background-color has-text-color has-background wp-element-button" href="tel:+18043127473">Call or text (804) 312-7473</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"4rem","bottom":"4rem"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull" style="padding-top:4rem;padding-bottom:4rem"><!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Emergency &amp; Repair</h3>
+<h3 class="wp-block-heading">Diagnosis &amp; Repair</h3>
 <!-- /wp:heading -->
 
 <!-- wp:list {"className":"sp-check"} -->
 <ul class="sp-check"><!-- wp:list-item -->
+<li>24/7 emergency service</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
 <li>No-start and hard-start diagnosis</li>
 <!-- /wp:list-item -->
 
@@ -75,7 +95,7 @@
 
 <!-- wp:list {"className":"sp-check"} -->
 <ul class="sp-check"><!-- wp:list-item -->
-<li>Multi-point condition inspection with written report</li>
+<li>Multi-point condition inspection with a report</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -110,6 +130,6 @@
 <!-- /wp:columns -->
 
 <!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
-<p class="has-muted-color has-text-color has-small-font-size">We focus on repair and maintenance of existing generators. Brands, coverage area and availability to be confirmed before launch.</p>
+<p class="has-muted-color has-text-color has-small-font-size">We focus on repair and maintenance of existing generators.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->

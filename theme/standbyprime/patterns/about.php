@@ -22,7 +22,15 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>[Owner bio placeholder: background, years of experience, training and certifications, and why the business was started in Chester, VA.]</p>
+<p>StandbyPRIME LLC is owned and operated by Steven Jackson, a generator technician with 8 years of experience servicing home standby generators. Steven spent those years working in Florida, where homeowners depend on backup power through hurricane season. He returned to Virginia to be close to family and started StandbyPRIME to bring that same experience to homeowners in Richmond, VA and surrounding areas.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Steven is Generac certified. StandbyPRIME focuses on repair and scheduled maintenance, including <a href="/plans/">PrimeGuard maintenance plans</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Emergency service is available 24/7. Call or text <a href="tel:+18043127473">(804) 312-7473</a> any time, or for anything that can wait, email <a href="mailto:admin@standbyprime.com">admin@standbyprime.com</a>.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 

@@ -61,7 +61,7 @@ def build_blueprint():
         "meta": {
             "title": "StandbyPRIME sandbox",
             "author": "David Jackson",
-            "description": "Design preview for StandbyPRIME generator repair & maintenance (Chester, VA).",
+            "description": "Design preview for StandbyPRIME generator repair & maintenance (Richmond, VA).",
         },
         "landingPage": "/",
         "preferredVersions": {"php": "8.2", "wp": "latest"},
