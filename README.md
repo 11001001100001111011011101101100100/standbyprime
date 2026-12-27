@@ -44,6 +44,18 @@ Do this in order:
 
 Internal links in content are root-relative (`/contact/`), so they work on a domain root with no search-replace. Only the sandbox shim handles Playground's sub-path.
 
+## Live SEO settings (set in WordPress, not in the theme)
+
+Updated 12/27/2026 for 24/7 emergency service. WordPress adds the site name after each title (the tagline on Home).
+
+| Page | Title | Description |
+|---|---|---|
+| Home | StandbyPRIME 24/7 Emergency Service | Home generator repair and maintenance in Richmond, VA and surrounding areas. 24/7 emergency service: call or text (804) 312-7473. |
+| Services | 24/7 Generator Repair Services in Richmond, VA | Standby and portable generator repair, load testing, battery and transfer switch service in Richmond, VA. 24/7 emergency service. |
+| Contact | 24/7 Generator Service in Richmond, VA: Contact Us | Request generator repair or maintenance in Richmond, VA. For 24/7 emergency service call or text (804) 312-7473, or send details online. |
+
+These three pages also have matching Open Graph titles and descriptions. The site has no LocalBusiness structured data yet.
+
 ## Claims and details to confirm with Steven before launch
 
 - Name spelling: StandbyPRIME (project title in Claude says "StanbyPRIME").
