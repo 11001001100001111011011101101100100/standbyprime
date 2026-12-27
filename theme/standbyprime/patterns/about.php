@@ -26,11 +26,11 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Steven is Generac certified and can process Generac warranty claims. StandbyPRIME focuses on repair and scheduled maintenance, including <a href="/plans/">PrimeGuard maintenance plans</a>.</p>
+<p>Steven is Generac certified. StandbyPRIME focuses on repair and scheduled maintenance, including <a href="/plans/">PrimeGuard maintenance plans</a>.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Call <a href="tel:+18043127473">(804) 312-7473</a> or email <a href="mailto:admin@standbyprime.com">admin@standbyprime.com</a>.</p>
+<p>Emergency service is available 24/7. Call or text <a href="tel:+18043127473">(804) 312-7473</a> any time, or for anything that can wait, email <a href="mailto:admin@standbyprime.com">admin@standbyprime.com</a>.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
