@@ -36,7 +36,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">PrimeGuard is StandbyPRIME's planned-maintenance program for residential standby generators. A technician services and test-runs your generator on a set schedule, and you get a written report after every visit.</p>
+<p class="has-text-align-center">PrimeGuard is StandbyPRIME's planned-maintenance program for residential standby generators. A technician services and test-runs your generator on a set schedule, and you get a report after every visit.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:columns -->
@@ -71,7 +71,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>After the test, you get a written report on your generator.</p>
+<p>After the test, you get a report on your generator.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
@@ -344,7 +344,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>You get a written report and reminders for the next visit.</p>
+<p>You get a report and reminders for the next visit.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
