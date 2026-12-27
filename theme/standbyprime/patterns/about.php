@@ -30,7 +30,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Call <a href="tel:+18043127473">(804) 312-7473</a> or email <a href="mailto:admin@standbyprime.com">admin@standbyprime.com</a>.</p>
+<p>Emergency service is available 24/7. Call <a href="tel:+18043127473">(804) 312-7473</a> any time, or for anything that can wait, email <a href="mailto:admin@standbyprime.com">admin@standbyprime.com</a>.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 

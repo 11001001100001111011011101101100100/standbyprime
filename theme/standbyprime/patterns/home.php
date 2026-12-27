@@ -16,7 +16,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"fontSize":"large"} -->
-<p class="has-large-font-size">StandbyPRIME repairs, inspects and maintains home and business generators, so they start when you need them most.</p>
+<p class="has-large-font-size">StandbyPRIME repairs, inspects and maintains home generators, so they start when you need them most.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
@@ -90,19 +90,19 @@
 <div class="wp-block-group alignfull has-amber-band-gradient-background has-background" style="padding-top:1.25rem;padding-bottom:1.25rem"><!-- wp:columns {"verticalAlignment":"center"} -->
 <div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center"} -->
 <div class="wp-block-column is-vertically-aligned-center"><!-- wp:paragraph {"align":"center","textColor":"navy-deep","style":{"typography":{"fontWeight":"800"}}} -->
+<p class="has-text-align-center has-navy-deep-color has-text-color" style="font-weight:800">Generac-Certified Technician</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"verticalAlignment":"center"} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:paragraph {"align":"center","textColor":"navy-deep","style":{"typography":{"fontWeight":"800"}}} -->
+<p class="has-text-align-center has-navy-deep-color has-text-color" style="font-weight:800">PrimeGuard Maintenance Plans</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"verticalAlignment":"center"} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:paragraph {"align":"center","textColor":"navy-deep","style":{"typography":{"fontWeight":"800"}}} -->
 <p class="has-text-align-center has-navy-deep-color has-text-color" style="font-weight:800">24/7 Emergency Service</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"verticalAlignment":"center"} -->
-<div class="wp-block-column is-vertically-aligned-center"><!-- wp:paragraph {"align":"center","textColor":"navy-deep","style":{"typography":{"fontWeight":"800"}}} -->
-<p class="has-text-align-center has-navy-deep-color has-text-color" style="font-weight:800">All Major Brands</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"verticalAlignment":"center"} -->
-<div class="wp-block-column is-vertically-aligned-center"><!-- wp:paragraph {"align":"center","textColor":"navy-deep","style":{"typography":{"fontWeight":"800"}}} -->
-<p class="has-text-align-center has-navy-deep-color has-text-color" style="font-weight:800">Repair &middot; Inspect &middot; Maintain</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -127,11 +127,11 @@
 <div class="wp-block-columns" style="margin-top:2rem"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:group {"className":"sp-card","style":{"spacing":{"padding":{"top":"1.5rem","bottom":"1.5rem","left":"1.5rem","right":"1.5rem"}}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
 <div class="wp-block-group sp-card has-white-background-color has-background" style="padding-top:1.5rem;padding-right:1.5rem;padding-bottom:1.5rem;padding-left:1.5rem"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Emergency Repair</h3>
+<h3 class="wp-block-heading">Generator Repair</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Won't start, won't transfer, or shuts down under load. We diagnose on site and get you back online.</p>
+<p>Won't start, won't transfer, or shuts down under load. We diagnose on site and get you back online. Emergency service is available 24/7.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
@@ -184,18 +184,6 @@
 <p>Testing and repair of automatic transfer switches so power moves to your generator when the grid drops.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
-<!-- /wp:column -->
-
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:group {"className":"sp-card","style":{"spacing":{"padding":{"top":"1.5rem","bottom":"1.5rem","left":"1.5rem","right":"1.5rem"}}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
-<div class="wp-block-group sp-card has-white-background-color has-background" style="padding-top:1.5rem;padding-right:1.5rem;padding-bottom:1.5rem;padding-left:1.5rem"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Portable Generator Repair</h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>Carburetor cleaning, fuel system repair, tune-ups and more for portable and job-site units.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
 <!-- /wp:group -->
@@ -220,7 +208,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Tell us the make, model and what's happening. Emergencies get priority.</p>
+<p>Tell us the make, model and what's happening. For an emergency, call us any time, day or night.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -248,7 +236,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>We fix it, run it under load, and leave you a written service record.</p>
+<p>We fix it, run it under load, and send you a service record.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
@@ -264,7 +252,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Our name is our promise: we keep your backup power ready, so your home or business stays running when the grid doesn't.</p>
+<p>Our name is our promise: we keep your backup power ready, so your home stays running when the grid doesn't.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 

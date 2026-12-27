@@ -12,7 +12,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"fontSize":"large"} -->
-<p class="has-large-font-size">Repair, inspection and maintenance for standby and portable generators.</p>
+<p class="has-large-font-size">Repair, inspection and maintenance for standby generators, with 24/7 emergency service. Generator down? Call <a href="tel:+18043127473">(804) 312-7473</a>.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -20,11 +20,15 @@
 <div class="wp-block-group alignfull" style="padding-top:4rem;padding-bottom:4rem"><!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Emergency &amp; Repair</h3>
+<h3 class="wp-block-heading">Diagnosis &amp; Repair</h3>
 <!-- /wp:heading -->
 
 <!-- wp:list {"className":"sp-check"} -->
 <ul class="sp-check"><!-- wp:list-item -->
+<li>24/7 emergency service</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
 <li>No-start and hard-start diagnosis</li>
 <!-- /wp:list-item -->
 
@@ -110,6 +114,6 @@
 <!-- /wp:columns -->
 
 <!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
-<p class="has-muted-color has-text-color has-small-font-size">We focus on repair and maintenance of existing generators. Brands, coverage area and availability to be confirmed before launch.</p>
+<p class="has-muted-color has-text-color has-small-font-size">We focus on repair and maintenance of existing generators.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->

@@ -47,7 +47,7 @@ Internal links in content are root-relative (`/contact/`), so they work on a dom
 ## Claims and details to confirm with Steven before launch
 
 - Name spelling: StandbyPRIME (project title in Claude says "StanbyPRIME").
-- Service list, "All Major Brands", "24/7 Emergency Service", hours, tri-county coverage area.
+- Service list, "All Major Brands", coverage area. (Hours are Mon-Fri 8:00 AM-5:00 PM with 24/7 emergency service, set by David 12/27/2026.)
 - Licensing/insurance: deliberately not claimed on the site. Add once confirmed.
 - No testimonials included (none exist yet). Add real ones only.
 
