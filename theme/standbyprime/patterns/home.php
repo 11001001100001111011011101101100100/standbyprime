@@ -19,6 +19,10 @@
 <p class="has-large-font-size">StandbyPRIME repairs, inspects and maintains home generators, so they start when you need them most.</p>
 <!-- /wp:paragraph -->
 
+<!-- wp:paragraph {"style":{"typography":{"fontWeight":"700"}}} -->
+<p style="font-weight:700">24/7 Emergency Service: call or text <a href="tel:+18043127473" style="color:#F5A623">(804) 312-7473</a></p>
+<!-- /wp:paragraph -->
+
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button -->
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/contact/">Request Service</a></div>
@@ -208,7 +212,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Tell us the make, model and what's happening. For an emergency, call us any time, day or night.</p>
+<p>Tell us the make, model and what's happening. For an emergency, call or text us any time, day or night.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 

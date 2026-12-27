@@ -12,8 +12,24 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"fontSize":"large"} -->
-<p class="has-large-font-size">Repair, inspection and maintenance for standby generators, with 24/7 emergency service. Generator down? Call <a href="tel:+18043127473">(804) 312-7473</a>.</p>
+<p class="has-large-font-size">Repair, inspection and maintenance for standby generators, with 24/7 emergency service.</p>
 <!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","gradient":"amber-band","style":{"spacing":{"padding":{"top":"2.5rem","bottom":"2.5rem"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-amber-band-gradient-background has-background" style="padding-top:2.5rem;padding-bottom:2.5rem"><!-- wp:heading {"textAlign":"center","textColor":"navy-deep"} -->
+<h2 class="wp-block-heading has-text-align-center has-navy-deep-color has-text-color">24/7 Emergency Service</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","textColor":"navy-deep"} -->
+<p class="has-text-align-center has-navy-deep-color has-text-color">Generator down? Emergency help is available 24 hours a day, 7 days a week.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"navy-deep","textColor":"white"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-white-color has-navy-deep-background-color has-text-color has-background wp-element-button" href="tel:+18043127473">Call or text (804) 312-7473</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"4rem","bottom":"4rem"}}},"layout":{"type":"constrained"}} -->

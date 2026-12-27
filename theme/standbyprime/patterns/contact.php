@@ -12,7 +12,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"fontSize":"large"} -->
-<p class="has-large-font-size">Generator down right now? Call us any time, day or night. For everything else, send the details and we'll get back to you.</p>
+<p class="has-large-font-size">Generator down right now? Call or text us any time, day or night. For everything else, send the details and we'll get back to you.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -37,7 +37,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><strong>Phone:</strong> <a href="tel:+18043127473">(804) 312-7473</a><br><strong>Email:</strong> <a href="mailto:admin@standbyprime.com">admin@standbyprime.com</a><br><strong>Hours:</strong> Mon&ndash;Fri 8:00 AM&ndash;5:00 PM<br><strong>Emergency service:</strong> 24/7, call (804) 312-7473<br><strong>Area:</strong> Richmond, VA &amp; surrounding areas</p>
+<p><strong>Phone:</strong> <a href="tel:+18043127473">(804) 312-7473</a><br><strong>Email:</strong> <a href="mailto:admin@standbyprime.com">admin@standbyprime.com</a><br><strong>Hours:</strong> Mon&ndash;Fri 8:00 AM&ndash;5:00 PM<br><strong>Emergency service:</strong> Open 24/7, call or text (804) 312-7473<br><strong>Area:</strong> Richmond, VA &amp; surrounding areas</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
